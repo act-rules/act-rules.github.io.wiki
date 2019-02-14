@@ -11,4 +11,4 @@ Welcome to the auto-wcag wiki!
 
 ## minutes
 
-- minutes-2019-02-14
+- [Minutes-2019-02-14](Minutes-2019-02-14)
