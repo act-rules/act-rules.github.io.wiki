@@ -6,8 +6,8 @@ Welcome to the auto-wcag wiki!
 - Bryn
 - Brian
 - Dagfinn
-- Shadi
-- Jey (last, 2019/02/14)
+- Jey (2019/02/14)
+- Shadi (2019/02/28)
 
 ## minutes
 
