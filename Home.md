@@ -11,4 +11,5 @@ Welcome to the auto-wcag wiki!
 
 ## minutes
 
+- [Minutes-2019-02-28](https://www.w3.org/2019/02/28-auto-wcag-minutes.html)
 - [Minutes-2019-02-14](Minutes-2019-02-14)
