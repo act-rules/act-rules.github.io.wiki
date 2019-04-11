@@ -6,6 +6,7 @@ Welcome to the auto-wcag wiki!
 - Bryn
 - Brian
 - Dagfinn
+- MarkS
 - Jey (2019/02/14)
 - Shadi (2019/02/28)
 
