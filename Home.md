@@ -13,8 +13,11 @@ Welcome to the auto-wcag wiki!
 
 ## minutes
 
-- [Minutes-2019-02-28](https://www.w3.org/2019/02/28-auto-wcag-minutes.html)
-- [Minutes-2019-02-14](Minutes-2019-02-14)
+- [Minutes 2019-04-11](https://www.w3.org/2019/04/11-act-r-minutes.html)
+- [Minutes 2019-03-28](https://www.w3.org/2019/03/28-auto-wcag-minutes.html)
+- 2019-02-21, no minutes
+- [Minutes 2019-02-28](https://www.w3.org/2019/02/28-auto-wcag-minutes.html)
+- [Minutes 2019-02-14](Minutes-2019-02-14)
 
 ## IRC Cheat Sheet
 
