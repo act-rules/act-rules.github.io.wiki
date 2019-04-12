@@ -15,3 +15,7 @@ Welcome to the auto-wcag wiki!
 
 - [Minutes-2019-02-28](https://www.w3.org/2019/02/28-auto-wcag-minutes.html)
 - [Minutes-2019-02-14](Minutes-2019-02-14)
+
+## IRC Cheat Sheet
+
+https://www.w3.org/WAI/PF/wiki/Teleconference_cheat_sheet
