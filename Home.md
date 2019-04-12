@@ -2,13 +2,14 @@ Welcome to the auto-wcag wiki!
 
 ## Scribe list:
 
-- Anne
 - Bryn
 - Brian
 - Dagfinn
 - MarkS
 - Jey (2019/02/14)
 - Shadi (2019/02/28)
+- Anne (2019/03/28)
+- Emma (2019/04/11)
 
 ## minutes
 
