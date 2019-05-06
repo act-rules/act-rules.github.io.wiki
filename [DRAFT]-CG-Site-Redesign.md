@@ -10,6 +10,10 @@ The re-design work should (in order of priority) make it easier for:
 3. Seasoned CG participants to find the resources they need (eg. running test cases etc.)
 4. Various other stakeholders to find the information they need (eg. managers, funders, etc.)
 
+## Non-Objectives
+
+This website is not intended to define Accessibility Conformance Testing (ACT) and its benefits. Instead, it should link out to relevant W3C pages, such as the [ACT Overview](https://www.w3.org/WAI/standards-guidelines/act/) page.
+
 # Audience
 
 Several audiences need to be addressed by the website. Following the above objectives, they can be categorized in primary and other audiences. Both audiences will be addressed but priority will be given to primary audience in the design.
