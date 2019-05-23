@@ -3,6 +3,7 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 
+- Carlos
 - Kasper
 - Audrey
 - Bryn
