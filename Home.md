@@ -2,9 +2,7 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-
 - Carlos
-- Kasper
 - Audrey
 - Bryn
 - MarkS
@@ -15,10 +13,14 @@ Welcome to the ACT-R community wiki!
 - Dagfinn (2019/04/24)
 - Brian (2019/05/09)
 - John (2019/05/23)
+- Jey (2019/06/13)
+- Kasper (2019/06/27)
 
 ## minutes
 
-- [Minutes 2019-05-23](https://www.w3.org/2019/05/23-act-r-minutes.html
+- [Minutes 2019-06-27](https://www.w3.org/2019/06/27-act-r-minutes.html)
+- [Minutes 2019-06-13](https://www.w3.org/2019/06/13-act-r-minutes.html)
+- [Minutes 2019-05-23](https://www.w3.org/2019/05/23-act-r-minutes.html)
 - [Minutes 2019-05-09](https://www.w3.org/2019/05/09-act-r-minutes.html)
 - [Minutes 2019-04-24](https://www.w3.org/2019/04/25-act-r-minutes.html)
 - [Minutes 2019-04-11](https://www.w3.org/2019/04/11-act-r-minutes.html)
