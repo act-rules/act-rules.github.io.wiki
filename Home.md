@@ -4,7 +4,8 @@ Welcome to the ACT-R community wiki!
 
 - Bryn
 - MarkS
-- Jey (2019/02/14)
+- Jean-Evyes
+- Daniel
 - Shadi (2019/02/28)
 - Anne (2019/03/28)
 - Emma (2019/04/11)
