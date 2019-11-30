@@ -3,7 +3,6 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 - MarkS
-- Emma (2019/04/11)
 - Brian (2019/05/09)
 - John (2019/05/23)
 - Kasper (2019/06/27)
@@ -15,10 +14,12 @@ Welcome to the ACT-R community wiki!
 - Shadi (2019/10/17)
 - Dagfinn (2019/10/24)
 - Jey (2019/11/14)
+- Emma (2019/11/28)
 
 
 ## Minutes
 
+- [Minutes 2019-11-28](https://www.w3.org/2019/11/28-act-r-minutes.html)
 - [Minutes 2019-11-14](https://www.w3.org/2019/11/14-act-r-minutes.html)
 - [Minutes 2019-10-24](https://www.w3.org/2019/10/24-act-r-minutes.html)
 - [Minutes 2019-10-17](https://www.w3.org/2019/10/17-act-r-minutes.html)
