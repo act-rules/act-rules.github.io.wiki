@@ -1,3 +1,5 @@
+Note: These tests were conducted on January 25th 2020
+
 ## Assistive Technologies Used:
 - JAWS 2020.1912.11 + Internet Explorer
 - JAWS 2020.1912.11 + Chrome 79.0.3945.130
