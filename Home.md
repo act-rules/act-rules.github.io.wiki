@@ -7,7 +7,6 @@ Welcome to the ACT-R community wiki!
 - John (2019/05/23)
 - Carlos (2019/07/11)
 - Anne (2019/07/25)
-- Daniel (2019/08/08)
 - Bryn (2019/09/12)
 - Shadi (2019/10/17)
 - Dagfinn (2019/10/24)
@@ -15,9 +14,11 @@ Welcome to the ACT-R community wiki!
 - Emma (2019/11/28)
 - Jean-Yves (2020/01/09)
 - Kasper (2020/01/23)
+- Daniel (2020/02/13)
 
 ## Minutes
 
+- [Minutes 2020-02-13](https://www.w3.org/2020/02/13-act-r-minutes.html)
 - [Minutes 2020-01-23](https://www.w3.org/2020/01/23-act-r-minutes.html)
 - [Minutes 2020-01-09](https://www.w3.org/2020/01/09-act-r-minutes.html)
 - [Minutes 2019-12-12](https://www.w3.org/2019/12/12-act-r-minutes.html)
