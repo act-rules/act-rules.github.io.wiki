@@ -57,6 +57,19 @@ NVDA 2019.3.1
 * `<iframe srcdoc="none+label+hidden" role="none" aria-label="none+label+hidden" aria-hidden="true"></iframe>` C: exposed, role of "IframePresentational" E, F: not exposed
 * `<iframe srcdoc="none+hidden" role="none" aria-hidden="true"></iframe>` C: exposed, role of "IframePresentational" E, F: not exposed
 
+## Images (additional fun with `alt` attribute on top of the rest)
+* `<img src="#" role="none" />` C, E, F: not exposed (good)
+* `<img src="#" aria-hidden="true" />` C, E, F: not exposed (good)
+* `<img src="#" alt="" />` C, E: not exposed (good) F: exposed because does not respect `alt=""` (bad)
+* `<img src="#" role="none" aria-label="none+label" />` C, F: exposed (good) E: not exposed (bad)
+* `<img src="#" role="none" alt="none+alt" />` C, E, F: not exposed (technically good and following specs, but arguably not so good)
+* `<img src="#" role="none" tabindex="0" />` C, E, F: exposed (good)
+* `<img src="#" alt="" tabindex="0" />` C: exposed (good, but that is a gray area of the specs which do not specify what to do, notably in that case the implicit role **is** `none`…) E: not exposed F: exposed but given that `alt=""` is ignored, it doesn't mean much
+* `<img src="#" role="none" aria-label="none+label+aria-hidden" aria-hidden="true"/>` C, E, F: not exposed (bad? because global `aria-*`)
+* `<img src="#" aria-hidden="true" aria-label="aria-hidden+label" />` C, E, F: not exposed (bad? because global `aria-*`)
+* `<img src="#" aria-hidden="true" alt="aria-hidden+alt" />` C, E, F: not exposed (technically good)
+* `<img src="#" aria-hidden="true" tabindex="0" />` C: exposed (good? because focusable) E, F: not exposed (bad?)
+
 # Conclusions
 Rule for Chrome seems to be: `focusable ? expose : aria-hidden ? hide : global aria-* ? expose : role`
 
