@@ -18,6 +18,7 @@ Welcome to the ACT-R community wiki!
 
 ## Minutes
 
+- [Minutes 2020-02-27](https://www.w3.org/2020/02/27-act-r-minutes.html)
 - [Minutes 2020-02-13](https://www.w3.org/2020/02/13-act-r-minutes.html)
 - [Minutes 2020-01-23](https://www.w3.org/2020/01/23-act-r-minutes.html)
 - [Minutes 2020-01-09](https://www.w3.org/2020/01/09-act-r-minutes.html)
