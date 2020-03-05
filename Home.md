@@ -13,14 +13,15 @@ Welcome to the ACT-R community wiki!
 - Bryn (2019/09/12)
 - Shadi (2019/10/17)
 - Dagfinn (2019/10/24)
-- Jey (2019/11/14)
 - Emma (2019/11/28)
 - Jean-Yves (2020/01/09)
 - Kasper (2020/01/23)
 - Daniel (2020/02/13)
+- Jey (2020/03/05)
 
 ## Minutes
 
+- [Minutes 2020-03-05](https://www.w3.org/2020/03/05-act-r-minutes.html)
 - [Minutes 2020-02-27](https://www.w3.org/2020/02/27-act-r-minutes.html)
 - [Minutes 2020-02-13](https://www.w3.org/2020/02/13-act-r-minutes.html)
 - [Minutes 2020-01-23](https://www.w3.org/2020/01/23-act-r-minutes.html)
