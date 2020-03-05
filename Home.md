@@ -3,6 +3,9 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 - MarkS
+- Steven
+- Adil
+- Sailesh
 - Brian (2019/05/09)
 - John (2019/05/23)
 - Carlos (2019/07/11)
