@@ -8,7 +8,6 @@ Welcome to the ACT-R community wiki!
 - Sailesh
 - Brian (2019/05/09)
 - John (2019/05/23)
-- Carlos (2019/07/11)
 - Anne (2019/07/25)
 - Bryn (2019/09/12)
 - Dagfinn (2019/10/24)
@@ -18,9 +17,11 @@ Welcome to the ACT-R community wiki!
 - Daniel (2020/02/13)
 - Jey (2020/03/05)
 - Shadi (2020/03/26)
+- Carlos (2020/04/09)
 
 ## Minutes
 
+- [Minutes 2020-04-09](https://www.w3.org/2020/04/09-act-r-minutes.html)
 - [Minutes 2020-03-26](https://www.w3.org/2020/03/26-act-r-minutes.html)
 - [Minutes 2020-03-05](https://www.w3.org/2020/03/05-act-r-minutes.html)
 - [Minutes 2020-02-27](https://www.w3.org/2020/02/27-act-r-minutes.html)
