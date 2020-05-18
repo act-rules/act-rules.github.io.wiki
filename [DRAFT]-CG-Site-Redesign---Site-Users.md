@@ -11,7 +11,7 @@ I want to learn what ACT rules are, and if the tests / audits that I do are cons
 ### What does the visit solve?
 They will need a high level explanation of ACT rules to get them started at first, and then they need to be able to look at individual rules, along with information that helps them understand what the different parts of a rule are.
 
-## 2. An Accessibility expert
+## 2. An Accessibility expert (wants to comment)
 
 ### Why visit Act Rules?
 
@@ -41,7 +41,7 @@ I want to contribute implementation data from my product, so that I can influenc
 
 They just need the “submit an implementation” page.
 
-## 5. An Accessibility expert
+## 5. An Accessibility expert rule contributor
 
 ### Why visit Act Rules?
 
