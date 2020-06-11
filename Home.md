@@ -11,15 +11,16 @@ Welcome to the ACT-R community wiki!
 - Anne (2019/07/25)
 - Bryn (2019/09/12)
 - Kasper (2020/01/23)
-- Jey (2020/03/05)
 - Shadi (2020/03/26)
 - Carlos (2020/04/09)
 - Jean-Yves (2020/04/23)
 - Emma (2020/05/14)
 - Daniel (2020/05/28)
+- Jey (2020/06/11)
 
 ## Minutes
 
+- [Minutes 2020-06-11](https://www.w3.org/2020/06/11-act-r-minutes.html)
 - [Minutes 2020-05-28](https://www.w3.org/2020/05/28-act-r-minutes.html)
 - Minutes 2020-05-14, no minutes
 - [Minutes 2020-04-23](https://www.w3.org/2020/04/23-act-r-minutes.html)
