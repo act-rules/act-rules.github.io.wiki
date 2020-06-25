@@ -5,6 +5,7 @@ Welcome to the ACT-R community wiki!
 - MarkS
 - Steven
 - Adil
+- Aron
 - Sailesh
 - Brian (2019/05/09)
 - John (2019/05/23)
