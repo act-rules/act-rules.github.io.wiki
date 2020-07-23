@@ -2,7 +2,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Aron
 - Kasper (2020/01/23)
 - Shadi (2020/03/26)
 - Jean-Yves (2020/04/23)
@@ -11,9 +10,11 @@ Welcome to the ACT-R community wiki!
 - Jey (2020/06/11)
 - Carlos (2020/06/25)
 - Adil (2020/07/09)
+- Aron (2020/07/23)
 
 ## Minutes
 
+- [Minutes 2020-07-23](https://www.w3.org/2020/07/23-act-r-minutes.html)
 - [Minutes 2020-07-09](https://www.w3.org/2020/07/09-act-r-minutes.html)
 - [Minutes 2020-06-25](https://www.w3.org/2020/06/25-act-r-minutes.html)
 - [Minutes 2020-06-11](https://www.w3.org/2020/06/11-act-r-minutes.html)
