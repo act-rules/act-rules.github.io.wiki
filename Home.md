@@ -3,7 +3,6 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 - Kasper (2020/01/23)
-- Shadi (2020/03/26)
 - Emma (2020/05/14)
 - Carlos (2020/06/25)
 - Adil (2020/07/09)
@@ -12,9 +11,11 @@ Welcome to the ACT-R community wiki!
 - Daniel (2020/08/27)
 - Helen
 - Jey (2020/09/10)
+- Shadi (2020/09/24)
 
 ## Minutes
 
+- [Minutes 2020-09-24](https://www.w3.org/2020/09/24-act-r-minutes.html)
 - [Minutes 2020-09-10](https://github.com/act-rules/act-rules.github.io/wiki/minutes-2020-09-10)
 - [Minutes 2020-08-27](https://www.w3.org/2020/08/27-act-r-minutes.html)
 - [Minutes 2020-08-13](https://www.w3.org/2020/08/13-act-r-minutes.html)
