@@ -5,16 +5,17 @@ Welcome to the ACT-R community wiki!
 - Kasper (2020/01/23)
 - Emma (2020/05/14)
 - Carlos (2020/06/25)
-- Adil (2020/07/09)
 - Aron (2020/07/23)
 - Jean-Yves (2020/08/13)
 - Daniel (2020/08/27)
 - Helen
 - Jey (2020/09/10)
 - Shadi (2020/09/24)
+- Adil (2020/10/08)
 
 ## Minutes
 
+- [Minutes 2020-10-08](https://www.w3.org/2020/10/08-act-r-minutes.html)
 - [Minutes 2020-09-24](https://www.w3.org/2020/09/24-act-r-minutes.html)
 - [Minutes 2020-09-10](https://github.com/act-rules/act-rules.github.io/wiki/minutes-2020-09-10)
 - [Minutes 2020-08-27](https://www.w3.org/2020/08/27-act-r-minutes.html)
