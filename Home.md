@@ -4,7 +4,6 @@ Welcome to the ACT-R community wiki!
 
 - Kasper (2020/01/23)
 - Emma (2020/05/14)
-- Aron (2020/07/23)
 - Daniel (2020/08/27)
 - Helen
 - Jey (2020/09/10)
@@ -12,9 +11,11 @@ Welcome to the ACT-R community wiki!
 - Adil (2020/10/08)
 - Carlos (2020/10/22)
 - Jean-Yves (2020/11/05)
+- Aron (2020/11/12)
 
 ## Minutes
 
+- [Minutes 2020-11-12](https://www.w3.org/2020/11/12-act-r-minutes.html)
 - [Minutes joint meeting with ACT Task Force, 2020-11-05](https://www.w3.org/2020/11/05-wcag-act-minutes.html)
 - [Minutes 2020-10-22](https://www.w3.org/2020/10/22-act-r-minutes.html)
 - [Minutes 2020-10-08](https://www.w3.org/2020/10/08-act-r-minutes.html)
