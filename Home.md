@@ -6,15 +6,16 @@ Welcome to the ACT-R community wiki!
 - Daniel (2020/08/27)
 - Helen
 - Jey (2020/09/10)
-- Shadi (2020/09/24)
 - Adil (2020/10/08)
 - Carlos (2020/10/22)
 - Jean-Yves (2020/11/05)
 - Aron (2020/11/12)
 - Emma (2020/11/26)
+- Shadi (2020/12/10)
 
 ## Minutes
 
+- [Minutes 2020-12-10](https://www.w3.org/2020/12/10-act-r-minutes.html)
 - [Minutes 2020-11-26](https://www.w3.org/2020/11/26-act-r-minutes.html)
 - [Minutes 2020-11-12](https://www.w3.org/2020/11/12-act-r-minutes.html)
 - [Minutes joint meeting with ACT Task Force, 2020-11-05](https://www.w3.org/2020/11/05-wcag-act-minutes.html)
