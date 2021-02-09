@@ -15,6 +15,7 @@ Welcome to the ACT-R community wiki!
 
 ## Minutes
 
+- [Minutes meeting on handling states on ACT rules, 2021-02-02](https://www.w3.org/2021/02/02-act-r-minutes.html)
 - [Minutes 2021-01-28](https://www.w3.org/2021/01/28-act-r-minutes.html)
 - [Minutes 2021-01-14](Minutes-2021-01-14)
 - [Minutes 2020-12-10](https://www.w3.org/2020/12/10-act-r-minutes.html)
