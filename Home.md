@@ -14,11 +14,12 @@ Welcome to the ACT-R community wiki!
 - Emma (2020/11/26)
 - Shadi (2020/12/10)
 - Jon (2021/01/14)
-- Daniel (2021/01/28)
-- Susan
+- Daniel M. (2021/01/28)
+- Susan (2021/02/11)
 
 ## Minutes
 
+- [Minutes 2021-02-11](Minutes-2021-02-11)
 - [Minutes meeting on handling states on ACT rules, 2021-02-02](https://www.w3.org/2021/02/02-act-r-minutes.html)
 - [Minutes 2021-01-28](https://www.w3.org/2021/01/28-act-r-minutes.html)
 - [Minutes 2021-01-14](Minutes-2021-01-14)
