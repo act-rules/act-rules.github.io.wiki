@@ -2,10 +2,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Helen
-- Anne
-- Samira
-- Will
 - Jey (2020/09/10)
 - Adil (2020/10/08)
 - Carlos (2020/10/22)
@@ -14,6 +10,10 @@ Welcome to the ACT-R community wiki!
 - Shadi (2020/12/10)
 - Jon (2021/01/14)
 - Daniel M. (2021/01/28)
+- Helen
+- Anne
+- Samira
+- Will
 - Susan (2021/02/11)
 - Jean-Yves (2020/11/25)
 
