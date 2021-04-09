@@ -15,10 +15,12 @@ Welcome to the ACT-R community wiki!
 - Samira
 - Will
 - Susan (2021/02/11)
-- Jean-Yves (2020/11/25)
+- Jean-Yves (2021/02/25)
+- Lionel (2020/04/08)
 
 ## Minutes
 
+- [Minutes 2021-04-08](https://www.w3.org/2021/04/08-act-r-minutes.html)
 - [Minutes 2021-02-25](https://www.w3.org/2021/02/25-act-r-minutes.html)
 - [Minutes 2021-02-11](Minutes-2021-02-11)
 - [Minutes meeting on handling states on ACT rules, 2021-02-02](https://www.w3.org/2021/02/02-act-r-minutes.html)
