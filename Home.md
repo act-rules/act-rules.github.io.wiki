@@ -2,8 +2,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Jey (2020/09/10)
-- Adil (2020/10/08)
 - Carlos (2020/10/22)
 - Aron (2020/11/12)
 - Emma (2020/11/26)
