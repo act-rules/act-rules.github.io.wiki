@@ -14,7 +14,7 @@ Welcome to the ACT-R community wiki!
 - Will
 - Susan (2021/02/11)
 - Jean-Yves (2021/02/25)
-- Lionel (2020/04/08)
+- Lionel (2021/04/08)
 
 ## Minutes
 
