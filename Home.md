@@ -2,7 +2,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Carlos (2020/10/22)
 - Aron (2020/11/12)
 - Emma (2020/11/26)
 - Shadi (2020/12/10)
@@ -16,9 +15,11 @@ Welcome to the ACT-R community wiki!
 - Jean-Yves (2021/02/25)
 - Lionel (2021/04/08)
 - Wilco (2021/04/22)
+- Carlos (2021/05/27)
 
 ## Minutes
 
+- [Minutes 2021-05-27](https://www.w3.org/2021/05/27-act-rules-minutes.html)
 - [Minutes 2021-04-22](https://www.w3.org/2021/04/22-act-r-minutes.html)
 - [Minutes 2021-04-08](https://www.w3.org/2021/04/08-act-r-minutes.html)
 - [Minutes 2021-02-25](https://www.w3.org/2021/02/25-act-r-minutes.html)
