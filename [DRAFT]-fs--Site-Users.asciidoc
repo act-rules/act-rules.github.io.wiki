@@ -49,4 +49,4 @@ I want to know how to contribute to ACT-Rules CG, so that the ACT rules project 
 
 ### What does the visit solve?
 
-They need a page that tells them what kinds of contributions are helpful (reviewing, rule writing, website development, implementation). They will need to know how to sign up to the group, where to go to contribute reviews, and when the calls are for the CG.
+They need a page that tells them what kinds of contributions are helpful (reviewing, rule writing, website development, implementation). They will need to know how to sign up to the group, where to go to contribute reviews, and when the calls are for t
