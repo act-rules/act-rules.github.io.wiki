@@ -2,7 +2,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Emma (2020/11/26)
 - Shadi (2020/12/10)
 - Jon (2021/01/14)
 - Helen
