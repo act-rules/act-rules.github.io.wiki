@@ -4,7 +4,7 @@ Welcome to the ACT-R community wiki!
 
 - Shadi (2020/12/10)
 - Jon (2021/01/14)
-- Helen
+- Helen (2021/09/23)
 - Anne
 - Samira
 - Will
