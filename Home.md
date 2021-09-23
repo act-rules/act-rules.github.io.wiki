@@ -4,7 +4,6 @@ Welcome to the ACT-R community wiki!
 
 - Shadi (2020/12/10)
 - Jon (2021/01/14)
-- Helen (2021/09/23)
 - Anne
 - Samira
 - Will
@@ -15,9 +14,11 @@ Welcome to the ACT-R community wiki!
 - Wilco (2021/06/24)
 - Carlos (2021/08/26)
 - Daniel M. (2021/09/09)
+- Helen (2021/09/23)
 
 ## Minutes
 
+- [Minutes 2021-09-23](https://www.w3.org/2021/09/23-act-r-minutes.html)
 - [Minutes 2021-09-09](Minutes-2021-09-09)
 - [Minutes 2021-08-26](https://www.w3.org/2021/08/26-act-r-minutes.html)
 - [Minutes 2021-07-22](https://www.w3.org/2021/07/22-act-r-minutes.html)
