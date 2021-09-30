@@ -18,6 +18,8 @@ Welcome to the ACT-R community wiki!
 
 ## Minutes
 
+### 2021
+
 - [Minutes 2021-09-23](https://www.w3.org/2021/09/23-act-r-minutes.html)
 - [Minutes 2021-09-09](Minutes-2021-09-09)
 - [Minutes 2021-08-26](https://www.w3.org/2021/08/26-act-r-minutes.html)
@@ -33,6 +35,9 @@ Welcome to the ACT-R community wiki!
 - [Minutes meeting on handling states on ACT rules, 2021-02-02](https://www.w3.org/2021/02/02-act-r-minutes.html)
 - [Minutes 2021-01-28](https://www.w3.org/2021/01/28-act-r-minutes.html)
 - [Minutes 2021-01-14](Minutes-2021-01-14)
+
+### 2020
+
 - [Minutes 2020-12-10](https://www.w3.org/2020/12/10-act-r-minutes.html)
 - [Minutes 2020-11-26](https://www.w3.org/2020/11/26-act-r-minutes.html)
 - [Minutes 2020-11-12](https://www.w3.org/2020/11/12-act-r-minutes.html)
@@ -57,6 +62,9 @@ Welcome to the ACT-R community wiki!
 - [Minutes 2020-02-13](https://www.w3.org/2020/02/13-act-r-minutes.html)
 - [Minutes 2020-01-23](https://www.w3.org/2020/01/23-act-r-minutes.html)
 - [Minutes 2020-01-09](https://www.w3.org/2020/01/09-act-r-minutes.html)
+
+### 2019
+
 - [Minutes 2019-12-12](https://www.w3.org/2019/12/12-act-r-minutes.html)
 - [Minutes 2019-11-28](https://www.w3.org/2019/11/28-act-r-minutes.html)
 - [Minutes 2019-11-14](https://www.w3.org/2019/11/14-act-r-minutes.html)
