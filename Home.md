@@ -22,7 +22,7 @@ Welcome to the ACT-R community wiki!
 
 - [Minutes 2021-10-14](https://www.w3.org/2021/10/14-act-r-minutes.html)
 - [Minutes 2021-09-23](https://www.w3.org/2021/09/23-act-r-minutes.html)
-- [Minutes 2021-09-09](Minutes-2021-09-09)
+- [Minutes 2021-09-09](https://github.com/act-rules/act-rules.github.io/wiki/Minutes-2021-09-09)
 - [Minutes 2021-08-26](https://www.w3.org/2021/08/26-act-r-minutes.html)
 - [Minutes 2021-07-22](https://www.w3.org/2021/07/22-act-r-minutes.html)
 - [Minutes 2021-07-08](https://www.w3.org/2021/07/08-act-r-minutes.html)
