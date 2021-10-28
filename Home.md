@@ -11,10 +11,10 @@ Welcome to the ACT-R community wiki!
 - Lionel (2021/04/08)
 - Aron (2020/11/12)
 - Wilco (2021/06/24)
-- Carlos (2021/08/26)
 - Daniel M. (2021/09/09)
 - Helen (2021/09/23)
 - Jean-Yves (2021/10/14)
+- Carlos (2021/10/28)
 
 ## Minutes
 
