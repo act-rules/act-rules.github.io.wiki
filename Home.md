@@ -9,17 +9,18 @@ Welcome to the ACT-R community wiki!
 - Susan (2021/02/11)
 - Lionel (2021/04/08)
 - Aron (2020/11/12)
-- Daniel M. (2021/09/09)
 - Helen (2021/11/25)
 - Carlos (2021/12/09)
 - Jean-Yves (2022/01/13)
 - Anne (2022/02/10)
 - Wilco (2022/02/17)
+- Daniel M. (2022/02/24)
 
 ## Minutes
 
 ### 2022
 
+- [Minutes 2022-02-24](https://www.w3.org/2022/02/24-act-r-minutes.html)
 - [Minutes 2022-02-17](https://www.w3.org/2022/02/17-act-r-minutes.html)
 - [Minutes 2022-02-10](https://www.w3.org/2022/02/10-act-r-minutes.html)
 - [Minutes 2022-01-27](https://www.w3.org/2022/01/27-act-r-minutes.html)
