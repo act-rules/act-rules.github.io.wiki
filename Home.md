@@ -13,8 +13,8 @@ Welcome to the ACT-R community wiki!
 - Carlos (2021/12/09)
 - Jean-Yves (2022/01/13)
 - Anne (2022/02/10)
-- Wilco (2022/02/17)
 - Daniel M. (2022/02/24)
+- Wilco (2022/03/03)
 
 ## Minutes
 
