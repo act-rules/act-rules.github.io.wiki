@@ -13,13 +13,14 @@ Welcome to the ACT-R community wiki!
 - Carlos (2021/12/09)
 - Jean-Yves (2022/01/13)
 - Anne (2022/02/10)
-- Daniel M. (2022/02/24)
 - Wilco (2022/03/03)
+- Daniel M. (2022/03/10)
 
 ## Minutes
 
 ### 2022
 
+- [Minutes 2022-03-10](https://www.w3.org/2022/03/10-act-r-minutes.html)
 - [Minutes 2022-03-03, coverage meeting](https://www.w3.org/2022/03/03-act-r-minutes.html)
 - [Minutes 2022-02-24](https://www.w3.org/2022/02/24-act-r-minutes.html)
 - [Minutes 2022-02-17, coverage meeting](https://www.w3.org/2022/02/17-act-r-minutes.html)
