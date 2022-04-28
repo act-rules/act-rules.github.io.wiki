@@ -20,6 +20,7 @@ Welcome to the ACT-R community wiki!
 
 ### 2022
 
+- [Minutes 2022-04-28](https://www.w3.org/2022/04/28-act-r-minutes.html)
 - [Minutes 2022-03-24](https://www.w3.org/2022/03/24-act-r-minutes.html)
 - [Minutes 2022-03-10](https://www.w3.org/2022/03/10-act-r-minutes.html)
 - [Minutes 2022-03-03, coverage meeting](https://www.w3.org/2022/03/03-act-r-minutes.html)
