@@ -8,11 +8,13 @@ Welcome to the ACT-R community wiki!
 - Carlos (2022/05/12)
 - Jean-Yves (2022/06/09)
 - Wilco (2022/06/23)
+- Todd (2022/07/14)
 
 ## Minutes
 
 ### 2022
 
+- [Minutes 2022-07-14](https://www.w3.org/2022/07/14-act-r-minutes.html)
 - [Minutes 2022-06-23](https://www.w3.org/2022/06/23-act-r-minutes.html)
 - [Minutes 2022-06-09](https://www.w3.org/2022/06/09-act-r-minutes.html)
 - [Minutes 2022-05-12](https://www.w3.org/2022/05/12-act-r-minutes.html)
