@@ -3,17 +3,19 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 - Anne (2022/02/10)
-- Helen (2022/03/24)
 - Carlos (2022/05/12)
 - Jean-Yves (2022/06/09)
 - Wilco (2022/06/23)
 - Todd (2022/07/14)
 - Daniel M. (2022/07/28)
+- Giacomo - not done yet
+- Helen (2022/09/08)
 
 ## Minutes
 
 ### 2022
 
+- [Minutes 2022-09-08](https://www.w3.org/2022/09/08-act-r-minutes.html)
 - [Minutes 2022-07-28](https://www.w3.org/2022/07/28-act-r-minutes.html)
 - [Minutes 2022-07-14](https://www.w3.org/2022/07/14-act-r-minutes.html)
 - [Minutes 2022-06-23](https://www.w3.org/2022/06/23-act-r-minutes.html)
