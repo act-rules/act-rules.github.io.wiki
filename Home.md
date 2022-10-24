@@ -4,12 +4,12 @@ Welcome to the ACT-R community wiki!
 
 - Anne (2022/02/10)
 - Carlos (2022/05/12)
-- Jean-Yves (2022/06/09)
 - Todd (2022/07/14)
 - Daniel M. (2022/07/28)
 - Giacomo - not done yet
 - Helen (2022/09/08)
 - Wilco (2022/09/22)
+- Jean-Yves (2022/10/13)
 
 ## Minutes
 
