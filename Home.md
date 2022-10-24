@@ -2,7 +2,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Anne (2022/02/10)
 - Carlos (2022/05/12)
 - Todd (2022/07/14)
 - Daniel M. (2022/07/28)
