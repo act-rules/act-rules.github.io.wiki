@@ -9,6 +9,7 @@ Welcome to the ACT-R community wiki!
 - Wilco (2022/09/22)
 - Jean-Yves (2022/10/13)
 - Giacomo (2022/10/27)
+- Aron
 
 ## Minutes
 
