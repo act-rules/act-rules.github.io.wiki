@@ -10,11 +10,13 @@ Welcome to the ACT-R community wiki!
 - Giacomo (2023/01/12)
 - Jean-Yves (2023/01/26)
 - Helen (2023/02/09)
+- Dan (2023/02/23)
 
 ## Minutes
 
 ### 2023
 
+- [Minutes 2023-02-23](https://www.w3.org/2023/02/23-act-r-minutes.html)
 - [Minutes 2023-02-09](https://www.w3.org/2023/02/09-act-r-minutes.html)
 - [Minutes 2023-01-26](https://www.w3.org/2023/01/26-act-r-minutes.html)
 - [Minutes 2023-01-12](https://www.w3.org/2023/01/12-act-r-minutes.html)
