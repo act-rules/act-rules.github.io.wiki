@@ -11,6 +11,8 @@ Welcome to the ACT-R community wiki!
 - Giacomo (2023/05/11)
 - Jean-Yves (2023/05/25)
 
+Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
+
 ## Minutes
 
 ### 2023
