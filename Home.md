@@ -3,7 +3,6 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 - Daniel M. (2022/07/28)
-- Aron
 - Helen (2023/02/09)
 - Giacomo (2023/05/11)
 - Jean-Yves (2023/05/25)
