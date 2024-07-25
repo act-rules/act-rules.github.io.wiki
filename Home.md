@@ -3,13 +3,13 @@ Welcome to the ACT-R community wiki!
 ## Scribe list:
 
 - Daniel M. (2022/07/28)
-- Giacomo (2023/05/11)
 - Carlos (2024/01/11)
 - Mark (2024/02/22)
 - Jean-Yves (2024/04/11)
 - Dan (2024/04/25)
 - Helen (2024/06/13)
 - Wilco (2024/06/27)
+- Giacomo (2024/07/11)
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
