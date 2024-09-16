@@ -1,5 +1,7 @@
 Welcome to the ACT-R community wiki!
 
+[Agenda for CG calls](https://github.com/act-rules/act-rules.github.io/wiki/Agenda-for-CG-meetings)
+
 ## Scribe list:
 
 - Daniel M. (2022/07/28)
