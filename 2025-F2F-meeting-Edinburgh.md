@@ -43,5 +43,6 @@ Coming soon
 - Gaicomo (unconfirmed)
 - Sage (remote)
 - Tom (remote, Friday only)
+- Kevin
 
 
