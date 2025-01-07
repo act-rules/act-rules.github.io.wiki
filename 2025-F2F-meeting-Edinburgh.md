@@ -40,7 +40,7 @@ Coming soon
 - Mark
 - Daniel
 - Helen
-- Gaicomo (unconfirmed)
+- Giacomo (unconfirmed)
 - Sage (remote)
 - Tom (remote, Friday only)
 - Kevin
