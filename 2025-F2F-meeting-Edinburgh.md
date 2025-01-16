@@ -26,10 +26,6 @@ Edinburgh EH2 3BU
 
 From the airport there is an express tram that runs every 15 minutes to `Edinburgh Princes Street West Stop`. This is a 5 minute walk from the venue and/or the hotel. Alternatively, a taxi ride should take about 35 minutes. 
 
-## Agenda
-
-Coming soon
-
 ## Attendees
 
 (If you're attending, feel free to add yourself)
@@ -45,4 +41,35 @@ Coming soon
 - Tom (remote, Friday only)
 - Kevin
 
+## Agenda
 
+### Day 1
+
+```
+ 9:00 Welcome & coffee
+ 9:30 Presentation: Web Platform Tests (Gaicomo)
+10:00 Working session 1
+12:00 Lunch break
+13:00 Working session 2
+17:00 End of the day
+18:00 Diner
+```
+
+### Day 2
+
+```
+ 9:00 Welcome & coffee
+ 9:30 Presentation: Jean-Yves (Topic TBD)
+10:00 Working session 3
+12:00 Lunch break
+13:00 Working session 4
+17:00 End of the day
+18:00 Diner for whoever's still around
+```
+
+### Working session goals
+
+- Accessibility support testing
+- Manual rules
+- Prep for CSUN
+- Pair program on ACT Tool bug
