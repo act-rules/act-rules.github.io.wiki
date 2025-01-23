@@ -52,6 +52,7 @@ From the airport there is an express tram that runs every 15 minutes to `Edinbur
 10:00 Working session 1
 12:00 Lunch break
 13:00 Working session 2
+16:00 Intro to ACT (for new members) (10am Eastern time)
 17:00 End of the day
 18:00 Diner
 ```
