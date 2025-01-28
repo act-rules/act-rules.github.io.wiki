@@ -36,7 +36,8 @@ From the airport there is an express tram that runs every 15 minutes to `Edinbur
 - Mark
 - Daniel
 - Helen
-- Giacomo (unconfirmed)
+- Giacomo
+- Enrico
 - Sage (remote)
 - Tom (remote, Friday only)
 - Kevin
