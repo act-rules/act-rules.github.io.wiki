@@ -50,7 +50,7 @@ From the airport there is an express tram that runs every 15 minutes to `Edinbur
 
 ```
  9:00 Welcome & coffee
- 9:30 Presentation: Web Platform Tests (Gaicomo)
+ 9:30 Presentation: Web Platform Tests (Giacomo)
 10:00 Working session 1
 12:00 Lunch break
 13:00 Working session 2
