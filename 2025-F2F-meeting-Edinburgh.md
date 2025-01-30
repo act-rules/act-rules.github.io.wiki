@@ -41,7 +41,7 @@ From the airport there is an express tram that runs every 15 minutes to `Edinbur
 - Sage (remote)
 - Tom (remote, Friday only)
 - Kevin
-- Shunguo (remote, Friday Morning only)
+- Shunguo (remote, Friday only)
 - Kathy (remote)
 
 ## Agenda
