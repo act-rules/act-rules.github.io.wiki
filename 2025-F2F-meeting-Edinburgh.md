@@ -64,7 +64,7 @@ From the airport there is an express tram that runs every 15 minutes to `Edinbur
 
 ```
  9:00 Welcome & coffee
- 9:30 Presentation: Jean-Yves (Topic TBD)
+ 9:30 Presentation: News from the Web (Jean-Yves)
 10:00 Working session 3
 12:00 Lunch break
 13:00 Working session 4
