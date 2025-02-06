@@ -77,5 +77,8 @@ From the airport there is an express tram that runs every 15 minutes to `Edinbur
 - Accessibility support testing
 - Manual rules
 - Prep for CSUN
+- ACT consistency with cannot tell
 - Pair program on ACT Tool bug
 - PR review
+- Target size
+- Extended test suite
