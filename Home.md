@@ -11,6 +11,7 @@ Welcome to the ACT-R community wiki!
 - Daniel M. (2024/10/31)
 - Mark (2024/12/12)
 - Jean-Yves (2025/01/23)
+- Giacomo (2025-02-20)
 - Dan (2025/03/06)
 - Giacomo (2025-03-20)
 
