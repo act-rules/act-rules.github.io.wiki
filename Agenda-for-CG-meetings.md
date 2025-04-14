@@ -1,4 +1,4 @@
-# 3 April Agenda
+# 17 April Agenda
 
 * ACT standup
 * ["Zoomed text node is not clipped with CSS overflow" \[59br37\]: Failed Example 3, 4, 5 satisfy the SC](https://github.com/act-rules/act-rules.github.io/issues/2306)
