@@ -4,7 +4,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Kathy (2024/09/19)
 - Carlos (2024/10/17)
 - Daniel M. (2024/10/31)
 - Mark (2024/12/12)
@@ -13,6 +12,7 @@ Welcome to the ACT-R community wiki!
 - Dan (2025/03/06)
 - Giacomo (2025-03-20)
 - Wilco (2025/04/03)
+- Kathy (2025/04/17)
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
@@ -20,6 +20,7 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 
 ### 2025
 
+- [Minutes 2025-04-17](https://www.w3.org/2025/04/17-act-r-minutes.html)
 - [Minutes 2025-04-03](https://www.w3.org/2025/04/03-act-r-minutes.html)
 - [Minutes 2025-03-20](https://www.w3.org/2025/03/20-act-r-minutes.html)
 - [Minutes 2025-03-06](https://www.w3.org/2025/03/06-act-r-minutes.html)
