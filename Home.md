@@ -22,7 +22,7 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 
 ### 2025
 
-- [Minutes 2025-10-02](https://www.w3.org/2025/19/02-act-r-minutes.html)
+- [Minutes 2025-10-02](https://www.w3.org/2025/10/02-act-r-minutes.html)
 - [Minutes 2025-09-18](https://www.w3.org/2025/09/18-act-r-minutes.html)
 - [Minutes 2025-09-04](https://www.w3.org/2025/09/04-act-r-minutes.html)
 - [Minutes 2025-08-21](https://www.w3.org/2025/08/21-act-r-minutes.html)
