@@ -9,12 +9,13 @@ Welcome to the ACT-R community wiki!
 - Jean-Yves (2025/01/23)
 - Wilco (2025/05/29)
 - Carlos (2025/06/12)
-- Giacomo (2025/06/26)
 - Sage (2025/07/10)
-- Dan (2025/07/24)
 - Kathy (2025/08/21)
 - Helen (2025/09/04)
 - Sasha (2025/09/18)
+- Dan (2025/10/30)
+- Giacomo (2025/10/30)
+- Shunguo Yan
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
