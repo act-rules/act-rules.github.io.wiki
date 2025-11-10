@@ -1,6 +1,7 @@
 # 30 October Agenda
 
 * ACT stand-up
-* [Manual Test Rules Status](https://github.com/act-rules/act-rules.github.io/issues/1952)
-* [Beginner Issues - Help Wanted](https://github.com/act-rules/act-rules.github.io/issues?q=state%3Aopen%20label%3A%22beginner%20issue%22)
-* [Stateful Rules](https://github.com/act-rules/act-rules.github.io/issues/1953)
+* [[b49b2e] Heading is descriptive - VO on macOS exposes empty headings in the rotor navigation #2361](https://github.com/act-rules/act-rules.github.io/issues/2361)
+* [aria-description and the rule "ARIA attribute is defined in WAI-ARIA" (5f99a7) #2366](https://github.com/act-rules/act-rules.github.io/issues/2366)
+* [Element in sequential focus order has visible focus [oj04fd] expectation allows common scenarios to pass even when failing #2368](https://github.com/act-rules/act-rules.github.io/issues/2368)
+* [Should rule classification be applied anymore? #2370](https://github.com/act-rules/act-rules.github.io/issues/2370)
