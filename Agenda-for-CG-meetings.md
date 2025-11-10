@@ -1,4 +1,4 @@
-# 30 October Agenda
+# 13 November Agenda
 
 * ACT stand-up
 * [[b49b2e] Heading is descriptive - VO on macOS exposes empty headings in the rotor navigation #2361](https://github.com/act-rules/act-rules.github.io/issues/2361)
