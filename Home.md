@@ -8,11 +8,11 @@ Welcome to the ACT-R community wiki!
 - Mark (2024/12/12)
 - Jean-Yves (2025/01/23)
 - Wilco (2025/05/29)
-- Carlos (2025/06/12)
 - Sage (2025/07/10)
 - Kathy (2025/08/21)
 - Helen (2025/09/04)
 - Sasha (2025/09/18)
+- Carlos (2025/10/02)
 - Dan (2025/10/30)
 - Giacomo (2025/10/30)
 - Shunguo Yan
