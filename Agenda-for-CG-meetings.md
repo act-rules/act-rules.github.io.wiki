@@ -1,4 +1,4 @@
-# 23 Jan Agenda
+# 22 Jan Agenda
 
 * ACT stand-up
 * [[b49b2e] Accessibility support note on empty headings being exposed](https://github.com/act-rules/act-rules.github.io/pull/2351)
