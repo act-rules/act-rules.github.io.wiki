@@ -1,5 +1,7 @@
-# 8 Jan Agenda
+# 23 Jan Agenda
 
 * ACT stand-up
-* [Accessibility Compat Data talk](https://lists.w3.org/Archives/Public/public-act-r/2026Jan/0001.html) with Lola Odelola
+* [[b49b2e] Accessibility support note on empty headings being exposed](https://github.com/act-rules/act-rules.github.io/pull/2351)
+* [Add merge and publication policy](https://github.com/act-rules/act-rules.github.io/pull/2363)
+* Rule-writing for WCAG 3
 * Review work (if time permits)
