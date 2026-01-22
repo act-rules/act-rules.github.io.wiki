@@ -21,6 +21,10 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 
 ## Minutes
 
+### 2026
+
+- [Minutes 2026-01-22](https://www.w3.org/2026/01/22-act-r-minutes.html)
+
 ### 2025
 
 - [Minutes 2025-11-13](https://www.w3.org/2025/11/13-act-r-minutes.html)
