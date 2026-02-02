@@ -1,7 +1,5 @@
-# 22 Jan Agenda
+# 5 Feb agenda
 
 * ACT stand-up
-* [[b49b2e] Accessibility support note on empty headings being exposed](https://github.com/act-rules/act-rules.github.io/pull/2351)
-* [Add merge and publication policy](https://github.com/act-rules/act-rules.github.io/pull/2363)
-* Rule-writing for WCAG 3
+* [Rule 2ee8b8 ("Visible label is part of accessible name"): introducing a new "label in name algorithm". ](https://github.com/act-rules/act-rules.github.io/issues?q=state%3Aopen%20label%3A%22Agenda%20item%22)
 * Review work (if time permits)
