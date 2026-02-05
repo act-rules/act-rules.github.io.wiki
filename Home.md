@@ -4,7 +4,6 @@ Welcome to the ACT-R community wiki!
 
 ## Scribe list:
 
-- Daniel M. (2024/10/31)
 - Mark (2024/12/12)
 - Wilco (2025/05/29)
 - Sage (2025/07/10)
@@ -16,6 +15,8 @@ Welcome to the ACT-R community wiki!
 - Giacomo (2025/10/30)
 - Shunguo Yan
 - Jean-Yves (2025/11/13)
+- Daniel M. (2024/10/31)
+
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
