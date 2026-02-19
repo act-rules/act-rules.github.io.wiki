@@ -1,5 +1,6 @@
-# 5 Feb agenda
+# 19 Feb agenda
 
-* ACT stand-up
-* [Rule 2ee8b8 ("Visible label is part of accessible name"): introducing a new "label in name algorithm". ](https://github.com/act-rules/act-rules.github.io/issues?q=state%3Aopen%20label%3A%22Agenda%20item%22)
-* Review work (if time permits)
+* Projects
+* [aria-required-owned-element should not allow invalid children for having aria-busy](https://github.com/act-rules/act-rules.github.io/pull/2387) 
+* [Add merge and publication policy](https://github.com/act-rules/act-rules.github.io/pull/2363 
+
