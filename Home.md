@@ -14,7 +14,7 @@ Welcome to the ACT-R community wiki!
 - Giacomo (2025/10/30)
 - Shunguo Yan
 - Jean-Yves (2025/11/13)
-- Daniel M. (2024/10/31)
+- Daniel M. (2026/01/22)
 - Kathy (2026/02/05)
 
 
