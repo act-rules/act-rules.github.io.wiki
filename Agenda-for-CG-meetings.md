@@ -1,6 +1,6 @@
-# 19 Feb agenda
+# 5 March agenda
 
-* Projects
-* [aria-required-owned-element should not allow invalid children for having aria-busy](https://github.com/act-rules/act-rules.github.io/pull/2387) 
-* [Add merge and publication policy](https://github.com/act-rules/act-rules.github.io/pull/2363) 
-
+* Time zone updates (US moves forward 8 March, Europe moves forward 29 March)
+* [Heading is descriptive rule](https://www.w3.org/wbs/114156/heading-is-descriptive-rule-updates/) survey, please complete by 18 March EOB
+* Project updates
+* AOB
