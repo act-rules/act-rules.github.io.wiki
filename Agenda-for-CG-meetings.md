@@ -1,6 +1,5 @@
-# 16 April agenda
+# 07 May agenda
 
 - Standup / Project updates
-- [Empty headings](https://github.com/act-rules/act-rules.github.io/pull/2351) - [survey](https://www.w3.org/wbs/114156/heading-is-descriptive-rule-updates/results/)
-- [Heading is descriptive concerns](https://github.com/act-rules/act-rules.github.io/issues/2390)
+- [Heading is descriptive concerns](https://github.com/act-rules/act-rules.github.io/issues/2390) - mentioned but to be read on the 16th April.
 - AOB
