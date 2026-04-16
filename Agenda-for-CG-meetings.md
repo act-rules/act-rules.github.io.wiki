@@ -1,4 +1,4 @@
-# 2 April agenda
+# 16 April agenda
 
 - Standup / Project updates
 - [Empty headings](https://github.com/act-rules/act-rules.github.io/pull/2351) - [survey](https://www.w3.org/wbs/114156/heading-is-descriptive-rule-updates/results/)
