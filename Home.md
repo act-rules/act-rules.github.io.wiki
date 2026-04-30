@@ -16,6 +16,7 @@ Welcome to the ACT-R community wiki!
 - Daniel M. (2026/01/22)
 - Kathy (2026/02/05)
 - Wilco (2026/02/19)
+- Anne
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
