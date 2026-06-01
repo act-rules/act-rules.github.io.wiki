@@ -13,10 +13,10 @@ Welcome to the ACT-R community wiki!
 - Shunguo Yan
 - Jean-Yves (2025/11/13)
 - Daniel M. (2026/01/22)
-- Kathy (2026/02/05)
 - Wilco (2026/02/19)
 - Anne
 - Dan (2026/04/30)
+- Kathy (2026/05/28)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
