@@ -1,6 +1,8 @@
-# May 28 agenda
+# June 11th agenda
 
 - [Ongoing projects](https://github.com/orgs/act-rules/projects/2)
-- [Dropping aria-busy exception](https://github.com/act-rules/act-rules.github.io/pull/2387)
-- [First element after heading (continued)](https://github.com/act-rules/act-rules.github.io/issues/2390)
+- [TPAC](https://github.com/act-rules/act-rules.github.io/issues/2417)
+- [ARIA 1.3](https://github.com/act-rules/act-rules.github.io/issues/2416)
 - [Review open PRs](https://github.com/act-rules/act-rules.github.io/issues)
+- [First element after heading (maybe)](https://github.com/act-rules/act-rules.github.io/issues/2390)
+
