@@ -2,7 +2,7 @@ Welcome to the ACT-R community wiki!
 
 [Agenda for CG calls](https://github.com/act-rules/act-rules.github.io/wiki/Agenda-for-CG-meetings)
 
-## Scribe list:
+## Scribe rotation list
 
 - Shunguo: (2025/07/03)
 - Sage: (2025/07/10)
