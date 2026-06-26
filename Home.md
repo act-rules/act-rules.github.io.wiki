@@ -12,13 +12,13 @@ Welcome to the ACT-R community wiki!
 - Wilco: (2026/02/19)
 - Anne
 - Godwin
-- Jean-Yves: (2026/04/23)
 - Dan Tripp: (2026/04/30)
 - Kathy Eng: (2026/05/28)
 - Sorin
 - Armagan
 - Giacomo: (2026/06/18)
 - Helen: (2026/06/04)
+- Jean-Yves: (2026/06/25)
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
