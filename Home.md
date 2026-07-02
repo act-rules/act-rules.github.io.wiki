@@ -16,9 +16,10 @@ Welcome to the ACT-R community wiki!
 - Kathy Eng: (2026/05/28)
 - Sorin
 - Armagan
-- Giacomo: (2026/06/18)
 - Helen: (2026/06/04)
+- Giacomo: (2026/06/18)
 - Jean-Yves: (2026/06/25)
+- Adam: (2026/07/02)
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
