@@ -26,7 +26,7 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 
 ## TPAC
 
-- [TPAC 2026 agenda][]
+- [[TPAC 2026 agenda]]
 
 
 ## Minutes
