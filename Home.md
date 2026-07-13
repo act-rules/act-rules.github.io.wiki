@@ -24,6 +24,11 @@ Welcome to the ACT-R community wiki!
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
+## TPAC
+
+- [TPAC 2026 agenda][]
+
+
 ## Minutes
 
 ### 2026
