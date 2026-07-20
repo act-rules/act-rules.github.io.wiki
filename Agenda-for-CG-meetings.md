@@ -1,6 +1,6 @@
 [scribe list](https://github.com/act-rules/act-rules.github.io/wiki)
 
-# July 9th agenda
+# July 23rd agenda
 
 - [Ongoing projects](https://github.com/orgs/act-rules/projects/2)
 - [TPAC](https://www.w3.org/wbs/114156/TPAC2026-preparation/results/)
