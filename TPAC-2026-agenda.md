@@ -1,4 +1,5 @@
-Agenda proposal:
+- [Complete TPAC schedule](https://www.w3.org/news-events/tpac/2026/schedule/)
+- [Registrants](https://www.w3.org/register/tpac2026/registrants#meeting-486)
 
 ## Tuesday 10:30 - 15:00
 
@@ -10,5 +11,3 @@ Agenda proposal:
 
 - 9:45 - 11:00 - WCAG 2.x task force joint meeting
 - 11:30 - 17:30 - How to get WCAG 3.0 ACT rules production ready
-
-[Complete TPAC schedule](https://www.w3.org/news-events/tpac/2026/schedule/)
