@@ -18,7 +18,7 @@ Welcome to the ACT-R community wiki!
 - Godwin: (2026/07/09)
 - Dan Tripp: (2026/07/23)
 - Wilco: (2026/07/30)
-- jenn (2026/08/06)
+- jennC (2026/08/06)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
