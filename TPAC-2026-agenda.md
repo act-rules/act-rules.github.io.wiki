@@ -10,4 +10,4 @@
 ## Friday 9:45 - 17:30
 
 - 9:45 - 11:00 - WCAG 2.x task force joint meeting
-- 11:30 - 17:30 - How to get WCAG 3.0 ACT rules production ready
+- 11:30 - 17:30 - Improving WCAG 3.0 ACT rules
