@@ -5,7 +5,6 @@ Welcome to the ACT-R community wiki!
 ## Scribe rotation list
 
 - Armagan (Not a scribe)
-- Shunguo: (2025/07/03)
 - Sasha: (2025/09/18)
 - Carlos: (2025/10/02)
 - Daniel: (2026/01/22)
@@ -19,6 +18,7 @@ Welcome to the ACT-R community wiki!
 - Wilco: (2026/07/30)
 - jennC: (2026/08/06)
 - Kathy Eng: (2026/08/20)
+- Shunguo: (2026/08/27)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
