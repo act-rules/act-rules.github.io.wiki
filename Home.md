@@ -31,6 +31,7 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 ## Minutes
 
 ### 2026
+- [Minutes 2026-08-27](https://www.w3.org/2026/08/27-wcag-act-minutes.html)
 - [Minutes 2026-08-20](https://www.w3.org/2026/08/20-wcag-act-minutes.html)
 - [Minutes 2026-07-30](https://www.w3.org/2026/07/30-wcag-act-minutes.html)
 - [Minutes 2026-07-23](https://www.w3.org/2026/07/23-wcag-act-minutes.html)
