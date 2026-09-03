@@ -9,7 +9,7 @@ Welcome to the ACT-R community wiki!
 - Carlos: (2025/10/02)
 - Daniel: (2026/01/22)
 - Anne
-- Sorin
+- Rune Sorensen
 - Helen: (2026/06/04)
 - Giacomo: (2026/06/18)
 - Adam: (2026/07/02)
