@@ -16,9 +16,9 @@ Welcome to the ACT-R community wiki!
 - Godwin: (2026/07/09)
 - Dan Tripp: (2026/07/23)
 - Wilco: (2026/07/30)
-- jennC: (2026/08/06)
 - Kathy Eng: (2026/08/20)
 - Shunguo: (2026/08/27)
+- jennC: (2026/09/03)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
@@ -31,6 +31,7 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 ## Minutes
 
 ### 2026
+- [Minutes 2026-09-03](https://www.w3.org/2026/09/03-wcag-act-minutes.html)
 - [Minutes 2026-08-27](https://www.w3.org/2026/08/27-wcag-act-minutes.html)
 - [Minutes 2026-08-20](https://www.w3.org/2026/08/20-wcag-act-minutes.html)
 - [Minutes 2026-07-30](https://www.w3.org/2026/07/30-wcag-act-minutes.html)
