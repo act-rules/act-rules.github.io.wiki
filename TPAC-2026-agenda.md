@@ -5,7 +5,7 @@
 
 - Boundary/verbose examples (https://github.com/act-rules/act-rules.github.io/pull/2185)
 - ARIA 1.3 (if still in progress)
-- Other projects
+- Other projects (Reflow rules?)
 
 ## Friday 9:45 - 17:30
 
