@@ -6,9 +6,7 @@ Welcome to the ACT-R community wiki!
 
 - Armagan (Not a scribe)
 - Sasha: (2025/09/18)
-- Carlos: (2025/10/02)
 - Daniel: (2026/01/22)
-- Anne
 - Rune Sorensen
 - Helen: (2026/06/04)
 - Giacomo: (2026/06/18)
