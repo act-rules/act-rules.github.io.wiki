@@ -7,6 +7,10 @@
 - ARIA 1.3 (if still in progress)
 - Other projects (Reflow rules?)
 
+## Tuesday evening
+
+- ACT dinner (TBD)
+
 ## Friday 9:45 - 17:30
 
 - 9:45 - 11:00 - WCAG 2.x task force joint meeting
