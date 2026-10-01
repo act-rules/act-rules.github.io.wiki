@@ -5,7 +5,6 @@ Welcome to the ACT-R community wiki!
 ## Scribe rotation list
 
 - Kudakwashe
-- Armagan (Not a scribe)
 - Sasha: (2025/09/18)
 - Daniel: (2026/01/22)
 - Rune Sorensen
@@ -15,9 +14,9 @@ Welcome to the ACT-R community wiki!
 - Wilco: (2026/07/30)
 - Kathy Eng: (2026/08/20)
 - Shunguo: (2026/08/27)
-- jennC: (2026/09/03)
 - Adam: (2026/09/10)
 - Helen: (2026/09/17)
+- jennC: (2026/10/01)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
