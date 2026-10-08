@@ -15,3 +15,8 @@
 
 - 9:45 - 11:00 - WCAG 2.x task force joint meeting
 - 11:30 - 17:30 - Improving WCAG 3.0 ACT rules
+
+
+## Potential topics
+
+- Maturity stages / definitions for ACT rules for WCAG 3.0
