@@ -7,3 +7,4 @@
 - TPAC reminder
 - Reflow of content
 - Other topics
+- [Text nodes and allowed accessibility child roles](https://github.com/act-rules/act-rules.github.io/issues/2461)
