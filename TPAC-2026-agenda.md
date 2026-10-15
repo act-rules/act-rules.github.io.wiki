@@ -11,7 +11,7 @@
   - ARIA 1.3
   - Other projects
 
-## Tuesday evening
+## Thursday evening
 
 - 19:30: ACT dinner @ [Tyrrelstown Asian Cuisine](https://www.tyrrelstownasian.ie/)
 
