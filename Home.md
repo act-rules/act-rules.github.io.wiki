@@ -8,7 +8,6 @@ Welcome to the ACT-R community wiki!
 - Sasha: (2025/09/18)
 - Daniel: (2026/01/22)
 - Rune Sorensen
-- Giacomo: (2026/06/18)
 - Godwin: (2026/07/09)
 - Dan Tripp: (2026/07/23)
 - Wilco: (2026/07/30)
@@ -17,6 +16,7 @@ Welcome to the ACT-R community wiki!
 - Adam: (2026/09/10)
 - Helen: (2026/09/17)
 - jennC: (2026/10/01)
+- Giacomo: (2026/10/15)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
