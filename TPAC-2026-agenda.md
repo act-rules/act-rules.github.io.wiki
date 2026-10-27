@@ -8,8 +8,7 @@
   - AI in tools
 
 - 13:15 to 15:00:
-  - ARIA 1.3
-  - Other projects
+  - Mobile app ACT Rules
 
 ## Thursday evening
 
@@ -18,7 +17,8 @@
 ## Friday 9:45 - 17:30: ACT Task Force
 
 - 9:45 - 11:00
-  - WCAG 2.x task force joint meeting
+  - ARIA 1.3
+  - Other projects
 
 - 11:30 - 12:45
   - Maturity stages / definitions for ACT rules for WCAG 3.0
