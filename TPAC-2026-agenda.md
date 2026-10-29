@@ -12,7 +12,7 @@
 
 ## Thursday evening
 
-- 19:30: ACT dinner @ [Tyrrelstown Asian Cuisine](https://www.tyrrelstownasian.ie/)
+- 19:30: ACT dinner @ [Kin Dee](https://kindee.ie/#menu)
 
 ## Friday 9:45 - 17:30: ACT Task Force
 
