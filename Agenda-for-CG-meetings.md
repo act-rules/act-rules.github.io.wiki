@@ -1,5 +1,7 @@
 [scribe list](https://github.com/act-rules/act-rules.github.io/wiki)
 
+[Agenda items](https://github.com/act-rules/act-rules.github.io/issues?q=state:open+label:%22Agenda+item%22)
+
 # October 1st agenda
 
 - [Ongoing projects](https://github.com/orgs/act-rules/projects/2)
