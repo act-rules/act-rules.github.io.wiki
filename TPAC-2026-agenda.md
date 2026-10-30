@@ -17,9 +17,9 @@
 ## Friday 9:45 - 17:30: ACT Task Force
 
 - 9:45 - 11:00
-  - ARIA 1.3
-  - Other projects
-
+  - [ARIA 1.3](https://github.com/act-rules/act-rules.github.io/issues/2400)
+  - [Other projects](https://github.com/orgs/act-rules/projects/)
+- 11:00 - 11:30: Break
 - 11:30 - 12:45
   - Maturity stages / definitions for ACT rules for WCAG 3.0
 
