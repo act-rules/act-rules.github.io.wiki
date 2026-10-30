@@ -1,6 +1,7 @@
 [scribe list](https://github.com/act-rules/act-rules.github.io/wiki)
 
 [Agenda items](https://github.com/act-rules/act-rules.github.io/issues?q=state:open+label:%22Agenda+item%22)
+[ARIA needs ACT review](https://github.com/w3c/aria/pulls?q=is:pr+state:open+label:%22needs+ACT+review%22)
 
 # October 1st agenda
 
