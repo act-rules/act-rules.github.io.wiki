@@ -17,18 +17,19 @@ Welcome to the ACT-R community wiki!
 - jennC: (2026/10/01)
 - Giacomo: (2026/10/15)
 - Kathy Eng: (2026/10/22)
+- Quintin: (2026/11/12)
 
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
-
-## TPAC
-
-- [[TPAC 2026 agenda]]
 
 
 ## Minutes
 
 ### 2026
+- [Minutes 2026-11-12](https://www.w3.org/2026/11/12-wcag-act-minutes.html)
+- [Minutes 2026-11-05](https://www.w3.org/2026/11/05-wcag-act-minutes.html)
+- [Minutes 2026-10-30](https://www.w3.org/2026/10/30-wcag-act-minutes.html)
+- [Minutes 2026-10-27](https://www.w3.org/2026/10/27-wcag-act-minutes.html)
 - [Minutes 2026-10-22](https://www.w3.org/2026/10/22-wcag-act-minutes.html)
 - [Minutes 2026-10-15](https://www.w3.org/2026/10/15-wcag-act-minutes.html)
 - [Minutes 2026-10-01](https://www.w3.org/2026/10/01-wcag-act-minutes.html)
