@@ -14,9 +14,9 @@ Welcome to the ACT-R community wiki!
 - Shunguo: (2026/08/27)
 - Adam: (2026/09/10)
 - Helen: (2026/09/17)
-- jennC: (2026/10/01)
 - Giacomo: (2026/10/15)
 - Kathy Eng: (2026/10/22)
+- jennC: (2026/10/30)
 - Quintin: (2026/11/12)
 
 
