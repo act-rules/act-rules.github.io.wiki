@@ -4,9 +4,11 @@
 
 # November 26th agenda
 
+
+
 - [Ongoing projects](https://github.com/orgs/act-rules/projects/2)
-- [WCAG Understanding docs, "Test Rules" section, "Test Rules are Partial Checks"](https://github.com/act-rules/act-rules.github.io/issues/2472)
-- [Text nodes and allowed accessibility child roles](https://github.com/act-rules/act-rules.github.io/issues/2461)
+- [ARIA: Case sensitivity in rules](https://github.com/w3c/aria/pull/2838)
+- [ARIA: Prohibit aria-checked and aria-selected from both being used on option](https://github.com/w3c/aria/pull/2965)
 - [Moratorium on AI in implementations](https://github.com/act-rules/act-rules.github.io/issues/2473)
 - [AGENDA ITEM: Call for review](https://github.com/act-rules/act-rules.github.io/issues/461)
 - Other topics
