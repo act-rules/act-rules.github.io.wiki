@@ -6,7 +6,6 @@ Welcome to the ACT-R community wiki!
 
 - Kudakwashe
 - Sasha: (2025/09/18)
-- Daniel: (2026/01/22)
 - Rune Sorensen
 - Godwin: (2026/07/09)
 - Dan Tripp: (2026/07/23)
@@ -18,6 +17,7 @@ Welcome to the ACT-R community wiki!
 - jennC: (2026/10/30)
 - Quintin: (2026/11/12)
 - Helen: (2026/11/19)
+- Daniel: (2026/12/03)
 
 Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conformance-testing/wiki/Scribing_Instructions) for IRC cheat list.
 
@@ -25,6 +25,7 @@ Check the [scribing instructions](https://www.w3.org/WAI/GL/task-forces/conforma
 ## Minutes
 
 ### 2026
+- [Minutes 2026-12-03](https://www.w3.org/2026/12/03-wcag-act-minutes.html)
 - [Minutes 2026-11-19](https://www.w3.org/2026/11/19-wcag-act-minutes.html)
 - [Minutes 2026-11-12](https://www.w3.org/2026/11/12-wcag-act-minutes.html)
 - [Minutes 2026-11-05](https://www.w3.org/2026/11/05-wcag-act-minutes.html)
