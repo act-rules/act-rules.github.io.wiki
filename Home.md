@@ -7,6 +7,7 @@ Welcome to the ACT-R community wiki!
 - Kudakwashe
 - Sasha: (2025/09/18)
 - Rune Sorensen
+- Karen
 - Godwin: (2026/07/09)
 - Dan Tripp: (2026/07/23)
 - Wilco: (2026/07/30)
